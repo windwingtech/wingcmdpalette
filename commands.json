@@ -1,0 +1,8 @@
+﻿{
+  "commands": [
+    { "name": "PowerShell", "cmd": "powershell.exe", "tags": ["工作套件","系统"], "single": false },
+    { "name": "记事本", "cmd": "notepad.exe", "tags": ["系统"], "single": true },
+    { "name": "Chrome 浏览器", "cmd": "\"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe\"", "tags": ["浏览器"], "single": true },
+    { "name": "Edge 浏览器", "cmd": "msedge.exe", "tags": ["工作套件","浏览器"], "single": true }
+  ]
+}
